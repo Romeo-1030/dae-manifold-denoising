@@ -1,0 +1,15 @@
+/.venv/
+/.cache/
+/data/
+/cropped/
+/figures/generated/
+/verification/
+/training-output/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+/runs/mnist_nsweep/**/*.pt
+/runs/medmnist_nsweep/**/*.pt
+/runs/yaleb_nsweep/**/*.pt
+/results/oct_anomaly_examples.png

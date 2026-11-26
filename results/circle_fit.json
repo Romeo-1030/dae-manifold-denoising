@@ -1,0 +1,13 @@
+{
+  "source_npz": "runs/circle_nsweep/circle_D6_d1_sigma0p14935_c1_m2_h128x64x32_K5_ep200_lr0p005_n150-3000_circle_m2_h128x64x32_n150_3000_K5_ep200_lr5e3/nsweep_results.npz",
+  "source_sha256": "34463eaff4fe1cef51c14f72850008de56e3f76b928772b721dbbb480735ca90",
+  "fit_idx_start": 2,
+  "fit_idx_end_inclusive": 19,
+  "fit_n_min": 210.0,
+  "fit_n_max": 4200.0,
+  "alpha": -0.6725546810065254,
+  "alpha_theory": -0.6666666666666666,
+  "intercept": -2.226819920063591,
+  "correction": "log10(MSE) - 4*log10(log10(n))",
+  "noisy_baseline": 0.0223054225
+}

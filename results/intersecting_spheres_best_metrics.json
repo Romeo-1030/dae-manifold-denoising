@@ -1,0 +1,29 @@
+{
+  "selected_run": "run_2",
+  "checkpoint_comparison": [
+    {
+      "run": "run_0",
+      "mse": 0.003856903873383999
+    },
+    {
+      "run": "run_1",
+      "mse": 0.0038586221635341644
+    },
+    {
+      "run": "run_2",
+      "mse": 0.003798999357968569
+    }
+  ],
+  "clean_target_mse": {
+    "noisy_overall": 0.004904461558908224,
+    "denoised_overall": 0.003798999125137925,
+    "noisy_near": 0.004993430804461241,
+    "denoised_near": 0.0042710076086223125,
+    "noisy_away": 0.004883115645498037,
+    "denoised_away": 0.0036857519298791885
+  },
+  "squared_distance_to_union": {
+    "noisy": 0.0045140883885324,
+    "denoised": 0.000920712249353528
+  }
+}

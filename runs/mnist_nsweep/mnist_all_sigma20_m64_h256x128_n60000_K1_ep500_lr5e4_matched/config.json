@@ -1,0 +1,36 @@
+{
+  "data_root": "data",
+  "download": false,
+  "digits": "",
+  "max_train": 0,
+  "max_test": 0,
+  "out_dir": "runs/mnist_nsweep/mnist_all_sigma20_m64_h256x128_n60000_K1_ep500_lr5e4_matched",
+  "exp_suffix": "",
+  "sigma": 20.0,
+  "c": 1.0,
+  "m": 64,
+  "hidden_dims": "256,128",
+  "n_list": "60000",
+  "n_test": 10000,
+  "K": 1,
+  "epochs": 500,
+  "lr": 0.0005,
+  "batch_size": 1024,
+  "print_every": 25,
+  "loss_type": "sum",
+  "center_by_train_mean": false,
+  "val_ratio": 0.1,
+  "early_stop_patience": 60,
+  "early_stop_min_delta": 0.001,
+  "resume": false,
+  "dataset": "mnist",
+  "D": 784,
+  "digits_parsed": [],
+  "n_list_parsed": [
+    60000
+  ],
+  "hidden_dims_parsed": [
+    256,
+    128
+  ]
+}

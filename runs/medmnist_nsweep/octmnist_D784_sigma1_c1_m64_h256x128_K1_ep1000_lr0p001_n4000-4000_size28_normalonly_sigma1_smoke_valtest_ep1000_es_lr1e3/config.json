@@ -1,0 +1,40 @@
+{
+  "dataset": "octmnist",
+  "data_root": "data",
+  "download": true,
+  "size": 28,
+  "max_train": 0,
+  "max_test": 0,
+  "train_splits": "train",
+  "test_splits": "val,test",
+  "train_labels": "3",
+  "test_labels": "3",
+  "out_dir": "runs/medmnist_nsweep/octmnist_D784_sigma1_c1_m64_h256x128_K1_ep1000_lr0p001_n4000-4000_size28_normalonly_sigma1_smoke_valtest_ep1000_es_lr1e3",
+  "exp_suffix": "normalonly_sigma1_smoke_valtest_ep1000_es_lr1e3",
+  "sigma": 1.0,
+  "c": 1.0,
+  "m": 64,
+  "hidden_dims": "256,128",
+  "n_list": "4000",
+  "n_test": 1000,
+  "K": 1,
+  "epochs": 1000,
+  "lr": 0.001,
+  "batch_size": 256,
+  "print_every": 20,
+  "loss_type": "sum",
+  "center_by_train_mean": false,
+  "val_ratio": 0.1,
+  "early_stop_patience": 120,
+  "early_stop_min_delta": 0.001,
+  "resume": false,
+  "dataset_name": "octmnist",
+  "D": 784,
+  "n_list_parsed": [
+    4000
+  ],
+  "hidden_dims_parsed": [
+    256,
+    128
+  ]
+}

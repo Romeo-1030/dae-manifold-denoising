@@ -1,0 +1,50 @@
+{
+  "out_dir": "runs/intersection_nsweep/two_circles_D2_d1_R1_offset0p65_sigma0p12_reval0p25_m2_h64x32_K3_ep150_lr0p001_n300-8000_main",
+  "exp_suffix": "main",
+  "D": 2,
+  "d": 1,
+  "radius": 1.0,
+  "center_offset": 0.65,
+  "component_prob": 0.5,
+  "sigma": 0.12,
+  "c": 1.0,
+  "eval_radius": 0.25,
+  "m": 2,
+  "hidden_dims": "64,32",
+  "n_list": "300,500,800,1200,1800,2500,4000,6000,8000",
+  "n_test": 4000,
+  "K": 3,
+  "epochs": 150,
+  "lr": 0.001,
+  "batch_size": 256,
+  "print_every": 50,
+  "val_ratio": 0.1,
+  "n_plot": 1600,
+  "resume": false,
+  "dataset": "two_intersecting_circles",
+  "n_list_parsed": [
+    300,
+    500,
+    800,
+    1200,
+    1800,
+    2500,
+    4000,
+    6000,
+    8000
+  ],
+  "hidden_dims_parsed": [
+    64,
+    32
+  ],
+  "intersection_points": [
+    [
+      0.0,
+      0.7599341869354248
+    ],
+    [
+      0.0,
+      -0.7599341869354248
+    ]
+  ]
+}

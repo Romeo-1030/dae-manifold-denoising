@@ -1,0 +1,31 @@
+{
+  "dataset": "octmnist",
+  "split": "train",
+  "size": 28,
+  "data_root": "data",
+  "n_total": 46026,
+  "D_after_preprocess": 784,
+  "k": 15,
+  "pca_dim": 0,
+  "num_repeats": 3,
+  "results": [
+    {
+      "subset_size": 12000,
+      "repeats": 3,
+      "methods": {
+        "MLE": {
+          "estimates": [
+            10.24376562874788,
+            10.30690970922075,
+            10.213120009245374
+          ],
+          "mean": 10.254598449071336,
+          "std": 0.04782404680166636,
+          "median": 10.24376562874788,
+          "min": 10.213120009245374,
+          "max": 10.30690970922075
+        }
+      }
+    }
+  ]
+}

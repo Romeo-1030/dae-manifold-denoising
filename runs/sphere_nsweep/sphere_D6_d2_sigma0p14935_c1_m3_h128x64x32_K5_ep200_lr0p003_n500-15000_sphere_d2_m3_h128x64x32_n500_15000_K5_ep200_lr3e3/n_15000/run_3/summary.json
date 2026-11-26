@@ -1,0 +1,13 @@
+{
+  "n_train": 15000,
+  "run": 3,
+  "best_eval": 0.008020314387977123,
+  "l2_rmse_orig": 0.08955620798122887,
+  "l2_rmse_noisy": 0.1498956834139769,
+  "err_noisy": 0.02246871590614319,
+  "gain": 0.014448401518166065,
+  "gain_ratio": 0.643045271412939,
+  "best_ckpt_epoch": 155,
+  "best_ckpt_test": 0.008020314387977123,
+  "checkpoint": "best_model.pt"
+}

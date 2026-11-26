@@ -1,0 +1,21 @@
+{
+  "n_train": 60000,
+  "n_train_opt": 54000,
+  "n_val": 6000,
+  "run": 0,
+  "best_eval": 18.72728729248047,
+  "best_eval_train": 14.745328903198242,
+  "l2_rmse_orig": 4.327503586651369,
+  "l2_rmse_noisy": 19.99348648818222,
+  "err_noisy": 399.739501953125,
+  "denoise_gain": 381.01221466064453,
+  "denoise_gain_ratio": 0.9531512717632882,
+  "err_per_dim": 0.02388684603632713,
+  "rmse_per_pixel": 0.1545536995232632,
+  "epochs_trained": 144,
+  "early_stopped": true,
+  "best_ckpt_epoch": 84,
+  "best_ckpt_val": 18.88040988667806,
+  "best_ckpt_test": 18.72728729248047,
+  "checkpoint": "best_model.pt"
+}

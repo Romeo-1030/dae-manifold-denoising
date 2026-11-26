@@ -1,0 +1,76 @@
+% Exact table environments from supplied final LaTeX.
+
+\begin{table}[!htbp]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lcccccc}
+\toprule
+Dataset
+& $D$
+& $d$
+& $\sigma$
+& $q_{0.99}/\hat{\tau}$
+& $\alpha_{\mathrm{theory}}$
+& $\hat{\alpha}_{\mathrm{empirical}}$ \\
+\midrule
+circle ($S^1$)   & 6 & 1 & 0.149 & $1/4$ & -0.67 & -0.67 \\
+sphere ($S^2$)   & 6 & 2 & 0.149 & $1/4$ & -0.50 & -0.50 \\
+3-sphere ($S^3$) & 6 & 3 & 0.299 & $1/2$ & -0.40 & -0.48 \\
+genus--2 surface & 3 & 2 & 0.151 & $3/4$ & -0.50 & -0.53 \\
+swiss roll       & 3 & 2 & 0.259 & $3/4$ & -0.50 & -0.53 \\
+\bottomrule
+\end{tabular}
+\caption{Single synthetic manifolds: theoretical and empirical log--log slopes. Here $\hat{\tau}$ denotes the exact reach for the circle and spheres and the estimated reach for the genus--2 surface and swiss roll. The quantity $q_{0.99}$ satisfies $\PP(\|\bepsilon\|_2\le q_{0.99})=0.99$.}
+\label{tab:synthetic_scaling}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccccc}
+\toprule
+Geometry
+& $(D,d)$
+& $\dim(\cI)$
+& $\sigma$
+& $\alpha_{\mathrm{theory}}$
+& $\hat{\alpha}_{\mathrm{overall}}$
+& $\hat{\alpha}_{\mathrm{int}}$
+& $\hat{\alpha}_{\mathrm{non}}$ \\
+\midrule
+X-shaped lines
+& $(2,1)$ & 0 & 0.12 & -0.667 & -0.643 & -0.591 & -0.665 \\
+Two intersecting circles
+& $(2,1)$ & 0 & 0.12 & -0.667 & -0.679 & -0.607 & -0.694 \\
+Two intersecting $2$-spheres
+& $(3,2)$ & 1 & 0.12 & -0.500 & -0.586 & -0.552 & -0.595 \\
+\bottomrule
+\end{tabular}
+\caption{Empirical log--log slopes for the intersecting synthetic examples. Here $D$ and $d$ denote the ambient and component dimensions, respectively, and $\dim(\cI)$ denotes the dimension of the intersection set. The slopes are estimated from corrected log--log fits of $\mathrm{MSE}/\log^4 n$, reported overall, in the intersection neighborhood, and in the non-intersection region.}
+\label{tab:intersecting_scaling}
+\end{table}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{lccccc}
+\toprule
+Dataset & $\sigma$ & $D$ & Mean relative noise level & $\hat{\alpha}_{\mathrm{empirical}}$ & $d_{\mathrm{eff}}$ \\
+\midrule
+MNIST & 3 & 784 & 0.338 & -0.166 & 10.0 \\
+MNIST & 4 & 784 & 0.450 & -0.204 & 7.8 \\
+MNIST & 5 & 784 & 0.563 & -0.234 & 6.6 \\
+Yale B & 3 & 2016 & 0.358 & -0.151 & 11.2 \\
+Yale B & 4 & 2016 & 0.478 & -0.129 & 13.5 \\
+Yale B & 5 & 2016 & 0.597 & -0.111 & 16.1 \\
+OCTMNIST (normal only) & 1 & 784 & 0.161 & -0.236 & 6.5 \\
+OCTMNIST (normal only) & 2 & 784 & 0.323 & -0.238 & 6.4 \\
+OCTMNIST (normal only) & 3 & 784 & 0.484 & -0.259 & 5.7 \\
+\bottomrule
+\end{tabular}
+\caption{Empirical log--log slopes and corresponding heuristic effective dimensions for the real image datasets. The mean relative noise level is the dataset average of $\|x_{\mathrm{noisy}}-x_{\mathrm{clean}}\|_2/\|x_{\mathrm{clean}}\|_2$.}
+\label{tab:image_scaling}
+\end{table}

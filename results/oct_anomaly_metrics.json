@@ -1,0 +1,37 @@
+{
+  "sigma": 1.0,
+  "rows": [
+    {
+      "group": "CNV",
+      "n": 3971,
+      "median_error": 1.08925461769104,
+      "auroc_vs_normal": 0.8366678178163799
+    },
+    {
+      "group": "DME",
+      "n": 1385,
+      "median_error": 1.2327337265014648,
+      "auroc_vs_normal": 0.8491915618766102
+    },
+    {
+      "group": "Drusen",
+      "n": 1112,
+      "median_error": 0.5067902505397797,
+      "auroc_vs_normal": 0.5881842344916013
+    },
+    {
+      "group": "Normal",
+      "n": 5364,
+      "median_error": 0.4361652433872223,
+      "auroc_vs_normal": null
+    },
+    {
+      "group": "All pathology",
+      "n": 6468,
+      "median_error": 0.9904784858226776,
+      "auroc_vs_normal": 0.7966294196819125
+    }
+  ],
+  "pooled_auroc": 0.7966294196819125,
+  "pooled_auprc": 0.805396825846959
+}

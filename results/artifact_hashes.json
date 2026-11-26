@@ -1,0 +1,34 @@
+{
+  "manuscript_sha256": "bccaa18b910a86f18fa73f9c57df67199c6174136481b0f25d124088381fa1ab",
+  "reference_figures": {
+    "figures/reference/Circle_scaling_figure6.png": "2f698da5f90037239d37feef5fcf8717f7e901940f3b24a9e8f461807950ce02",
+    "figures/reference/Comparison_three_simulated_manifolds.png": "7ab5e9852bf9d5402f09f8bc02b6ef63e50fcb8bf0470b6ea53a2690e3d54e99",
+    "figures/reference/Comparison_three_simulated_manifolds_2D.png": "08d73e0e065222848e0a455710c90195b4c93dc908ac567bba42a80371f014a2",
+    "figures/reference/Image_scaling_figure12.png": "04aeeefd8a91cee0cf7c824b1f924820c1f678a4f653796055070ed8f2bda0f8",
+    "figures/reference/intersecting_reconstructions_three_geometries.png": "39a38dc426deba1f37dc7687256fc53b66efd7646c10363e88cc326d6c2c38e2",
+    "figures/reference/xshape_error_and_switch_vs_distance.png": "05540e5f873b87e2f3c1857163a30c68d53573d5c209ccc1a283e7d9f6aefb1f",
+    "figures/reference/xshape_near_away_scaling.png": "d7e7172cf14ab49e5c95013269394faba604cdcd188cdaecddae2d371dca6858"
+  },
+  "saved_arrays": {
+    "results/circle.npz": "46bacc413b7dc52fda71739eb8bbe5bdf2dfa8094a72f6b81dfb0e5e60da7f6a",
+    "results/genus2.npz": "de98fca79b49513b8a89cb7c7a4c522c4ec7f5ae6487960a166ddc94588a518a",
+    "results/mnist-20.npz": "3f0adf4e8e59cb684fdab5540972c26b56b76f7763dd0ad34a5c87734dcd63aa",
+    "results/mnist-3.npz": "95391183d890ff1df3ed61c3c22ae28f51f6acf3be7eab0efc3167312afa55d5",
+    "results/mnist-4.npz": "6ce52cf1f89bd82aacb680b546d213a540d6ac008eb30fa37febaf28971c634c",
+    "results/mnist-5.npz": "5ced4d4e831e97bcaadc7adad6cd3573aa2b89d569b2a7765e4abb380adb4527",
+    "results/oct-anomaly.npz": "a7725f44c46eb041adcf5767bf62c33f26fc8fe50bfa3826768864c6cbcc2932",
+    "results/octmnist-1.npz": "aa46f23f45638106a45f08d71d825e3298d62138e5be632665cdc35de3c1f642",
+    "results/octmnist-2.npz": "822bc1f79a9069c4c01c3589d95d6bbda47170d05e704c1cc6a1b41c95e2a9a1",
+    "results/octmnist-3.npz": "267b500102dff6b795bd883ea938e0bf9b0e31142b5151bfa227ed60074ab1d7",
+    "results/sphere2.npz": "b345363d5cf3ffb083951b83af225033e2289abe0f1ea85219098cb195cffd7a",
+    "results/sphere3.npz": "12355df0d9ae7872f3b8c868738761a37c6fee5e4bde966a367a7d8cb11e7b02",
+    "results/swissroll.npz": "d1938e1cb05e891943b8ad08d6163384abe5fc26e392545270bd00a9722767ec",
+    "results/two-circles.npz": "c4216c6b0e54558e57e271feae22476230a9179c5f23069c2b526b5ede99d417",
+    "results/two-spheres.npz": "b872ec216ffd98afc47765d8faaaad8f93df00c420492112166cf4a1d63e8fe7",
+    "results/xshape.npz": "63aecf8ee1781e3b8747c3af6731b23740a28f12b150032c26acacd122bd2de2",
+    "results/xshape_regional.npz": "ff78926cfba12950cb09fb92190320a6b5117cd4fbc44b9021fd3906fcac91ed",
+    "results/yaleb-3.npz": "071094ca301f492f8e2c261475f6d4d356f1385c1bb093565fe1ddf716398242",
+    "results/yaleb-4.npz": "9eff040861c5ab7df288e29739984d3bfd6f641fdc5efc3e0d0fc9c6c4f06d78",
+    "results/yaleb-5.npz": "bcc6555881eb2680eeecf84b095000aa0fda17af2c81f517643ddf88c4b77a9f"
+  }
+}

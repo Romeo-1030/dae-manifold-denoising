@@ -1,0 +1,38 @@
+{
+  "checkpoint": "runs/mnist_nsweep/mnist_all_sigma20_m64_h256x128_n60000_K1_ep500_lr5e4_matched/n_60000/run_0/best_model.pt",
+  "sigma_train": 20.0,
+  "sigma_test": 20.0,
+  "pixel_noise_std": 0.7142857142857143,
+  "selection": "Clean samples are correctly classified with probability at least 0.8. Candidates are ranked by separation between the mean source-class and competing-class reconstructions, weighted toward nondegenerate switch rates.",
+  "pages": [
+    "runs/latent_space_vis/mnist_1_7_sigma20_selected_C03_C09_page1.png"
+  ],
+  "candidates": [
+    {
+      "candidate_id": 3,
+      "source_class": 1,
+      "target_class": 7,
+      "test_index": 4864,
+      "replay_noise_seed": 1202099,
+      "score": 0.8556376628549353,
+      "switch_rate_screen": 0.02734375,
+      "mean_separation_screen": 2.623319387435913,
+      "clean_source_probability": 0.9999400470186537,
+      "source_realization_index": 165,
+      "target_realization_index": 133
+    },
+    {
+      "candidate_id": 9,
+      "source_class": 7,
+      "target_class": 1,
+      "test_index": 3580,
+      "replay_noise_seed": 7202068,
+      "score": 1.505437116177861,
+      "switch_rate_screen": 0.7578125,
+      "mean_separation_screen": 1.757016658782959,
+      "clean_source_probability": 0.9902315842041373,
+      "source_realization_index": 98,
+      "target_realization_index": 220
+    }
+  ]
+}

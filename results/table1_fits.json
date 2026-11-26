@@ -1,0 +1,42 @@
+[
+  {
+    "experiment": "circle",
+    "lo": 2,
+    "hi": 19,
+    "q_tau": "1/4",
+    "slope": -0.6725546810065254,
+    "origin": "paper_alpha_revision_2026-11-07/fits/circle.json"
+  },
+  {
+    "experiment": "sphere2",
+    "lo": 7,
+    "hi": 17,
+    "q_tau": "1/4",
+    "slope": -0.4985965511399962,
+    "origin": "runs/sphere_nsweep/sphere_D6_d2_sigma0p14935_c1_m3_h128x64x32_K5_ep200_lr0p003_n500-15000_sphere_d2_m3_h128x64x32_n500_15000_K5_ep200_lr3e3/log10mse_vs_log10n_tabletrim_idx7_17.json"
+  },
+  {
+    "experiment": "sphere3",
+    "lo": 4,
+    "hi": 12,
+    "q_tau": "1/2",
+    "slope": -0.4793090974899212,
+    "origin": "runs/sphere_nsweep/sphere_D6_d3_sigma0p2987_c1_m4_h64x32_K5_ep120_lr0p001_n1000-30000_sphere_d3_m4_h64x32_n1000_15000_K5_ep120_lr1e3_sigma_half_valsplit/log10mse_vs_log10n_fit.json"
+  },
+  {
+    "experiment": "genus2",
+    "lo": 7,
+    "hi": 14,
+    "q_tau": "3/4",
+    "slope": -0.5274302444584804,
+    "origin": "runs/genus_nsweep/genus2_D3_d2_sigma0p150787_c1_m3_h128x64x32_K5_ep150_lr0p001_n500-40000_a2p8_clevel1_box3p2_genus2_m3_h128x64x32_n500_40000_K5_ep150_lr1e3/log10mse_vs_log10n_plateautrim_idx7_14.json"
+  },
+  {
+    "experiment": "swissroll",
+    "lo": 7,
+    "hi": 14,
+    "q_tau": "3/4",
+    "slope": -0.5255961274608851,
+    "origin": "runs/swissroll_nsweep/swissroll_D3_d2_sigma0p259257_c1_t1p5-4p5pi_h-1-1_m4_h128x64x32_K5_ep150_lr0p001_n500-15000_swissroll_m4_h128x64x32_n500_15000_K5_ep150_lr1e3/log10mse_vs_log10n_plateautrim_idx7_14.json"
+  }
+]

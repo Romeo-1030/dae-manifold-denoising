@@ -1,0 +1,55 @@
+{
+  "source_run_dir": "runs/intersection_nsweep/xshape_D2_d1_sigma0p12_c1_angle45_margin0_m2_h64x32_K3_ep120_lr0p001_n300-8000_xshape_main",
+  "n_test": 5000,
+  "noise_reps": 64,
+  "sigma": 0.12,
+  "per_coordinate_noise_std": 0.0848528137423857,
+  "eval_radius": 0.25,
+  "corrected_slopes": {
+    "Overall": -0.6430316699422849,
+    "Near intersection": -0.5914963025146113,
+    "Away from intersection": -0.665240685941089
+  },
+  "radius_table_at_n_max": [
+    {
+      "r": 0.1,
+      "near_fraction": 0.095,
+      "mse_near_mean": 0.00838471514483293,
+      "mse_near_std": 0.00024131203978005754,
+      "mse_away_mean": 0.007741314979890983,
+      "mse_away_std": 6.494500289670228e-05,
+      "switch_near_mean": 0.4349342105263158,
+      "switch_away_mean": 0.027832642725598527
+    },
+    {
+      "r": 0.2,
+      "near_fraction": 0.1962,
+      "mse_near_mean": 0.009761222948630651,
+      "mse_near_std": 0.00011126429247427268,
+      "mse_away_mean": 0.007324317004531622,
+      "mse_away_std": 5.0027098801420666e-05,
+      "switch_near_mean": 0.3129194274549779,
+      "switch_away_mean": 0.006360413038069172
+    },
+    {
+      "r": 0.25,
+      "near_fraction": 0.251,
+      "mse_near_mean": 0.010113163851201534,
+      "mse_near_std": 0.00016353569742164469,
+      "mse_away_mean": 0.007028082696100076,
+      "mse_away_std": 1.904164758708572e-05,
+      "switch_near_mean": 0.258179780876494,
+      "switch_away_mean": 0.002275255896751224
+    },
+    {
+      "r": 0.3,
+      "near_fraction": 0.3036,
+      "mse_near_mean": 0.010144518688321114,
+      "mse_near_std": 0.0002107597829209796,
+      "mse_away_mean": 0.006781393196433783,
+      "mse_away_std": 2.0618091775120267e-05,
+      "switch_near_mean": 0.21728151075977165,
+      "switch_away_mean": 0.0007763139000574382
+    }
+  ]
+}

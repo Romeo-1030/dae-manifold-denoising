@@ -1,0 +1,43 @@
+{
+  "manifold": "sphere",
+  "out_dir": "runs/sphere_nsweep/sphere_D6_d3_sigma0p2987_c1_m4_h64x32_K5_ep120_lr0p001_n1000-30000_sphere_d3_m4_h64x32_n1000_15000_K5_ep120_lr1e3_sigma_half_valsplit",
+  "exp_suffix": "sphere_d3_m4_h64x32_n1000_15000_K5_ep120_lr1e3_sigma_half_valsplit",
+  "D": 6,
+  "d": 3,
+  "sigma": 0.2987,
+  "c": 1.0,
+  "m": 4,
+  "hidden_dims": "64,32",
+  "n_list": "1000,1300,1700,2200,2800,3600,4600,6000,7600,9800,12500,15000,18000,22000,26000,30000",
+  "n_test": 2000,
+  "K": 5,
+  "epochs": 120,
+  "lr": 0.001,
+  "batch_size": 256,
+  "val_ratio": 0.1,
+  "random_embed": false,
+  "print_every": 20,
+  "resume": true,
+  "n_list_parsed": [
+    1000,
+    1300,
+    1700,
+    2200,
+    2800,
+    3600,
+    4600,
+    6000,
+    7600,
+    9800,
+    12500,
+    15000,
+    18000,
+    22000,
+    26000,
+    30000
+  ],
+  "hidden_dims_parsed": [
+    64,
+    32
+  ]
+}
